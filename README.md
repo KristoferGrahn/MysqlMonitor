@@ -23,6 +23,18 @@ speed scale with its metric. Each server/metric pair has its own distinct
 color, and the summary at the top identifies each server's values. Set
 `MYSQL_SCREENSAVER_SECONDS` to prefill the timeout setting on startup.
 
+## Screenshots
+
+The examples below use sample values and hostnames.
+
+### Dashboard
+
+![MysqlMonitor dashboard showing grouped metrics for two servers](screenshots/dashboard.png)
+
+### Screensaver
+
+![MysqlMonitor NetWare-style screensaver with per-server, per-metric snakes](screenshots/screensaver.png)
+
 ## Run
 
 Python 3.10 or later, Tkinter, and the PyMySQL package are required. On Debian
