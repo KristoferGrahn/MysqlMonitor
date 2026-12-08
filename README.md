@@ -23,6 +23,22 @@ speed scale with its metric. Each server/metric pair has its own distinct
 color, and the summary at the top identifies each server's values. Set
 `MYSQL_SCREENSAVER_SECONDS` to prefill the timeout setting on startup.
 
+## Debian 13 package
+
+The Debian packaging configuration targets Debian 13 (trixie). From the
+repository root, install the build tools and create the package:
+
+```sh
+sudo apt install dpkg-dev debhelper python3-tk
+dpkg-buildpackage -us -uc -b
+```
+
+Install the resulting package and its runtime dependencies with:
+
+```sh
+sudo apt install ../mysqlmonitor_0.1.0-1_all.deb
+```
+
 ## Screenshots
 
 The examples below use sample values and hostnames.

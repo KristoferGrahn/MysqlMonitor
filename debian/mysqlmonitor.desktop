@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=MysqlMonitor
+Comment=Monitor MySQL server metrics
+Exec=mysqlmonitor
+Icon=utilities-system-monitor
+Terminal=false
+Categories=System;Monitor;
+StartupNotify=true

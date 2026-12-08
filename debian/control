@@ -1,0 +1,23 @@
+Source: mysqlmonitor
+Section: admin
+Priority: optional
+Maintainer: Kristofer Grahn <kristofer.grahn@7ms.se>
+Build-Depends:
+ debhelper-compat (= 13),
+ python3,
+ python3-tk
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Homepage: https://github.com/KristoferGrahn/MysqlMonitor
+
+Package: mysqlmonitor
+Architecture: all
+Depends:
+ ${misc:Depends},
+ python3 (>= 3.13~),
+ python3-pymysql,
+ python3-tk
+Description: MySQL server metrics monitor with a NetWare-style GUI
+ MysqlMonitor displays MySQL connection and query rates, InnoDB metrics,
+ replication lag, and transaction details. It supports local socket and
+ remote TLS connections, and can monitor up to two servers.

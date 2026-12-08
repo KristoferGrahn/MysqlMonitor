@@ -1,0 +1,7 @@
+bin/mysqlmonitor usr/bin
+debian/mysqlmonitor.desktop usr/share/applications
+mysql_metrics.py usr/lib/mysqlmonitor
+mysqlmonitor.py usr/lib/mysqlmonitor
+screensaver.py usr/lib/mysqlmonitor
+screenshots/dashboard.png usr/share/doc/mysqlmonitor/screenshots
+screenshots/screensaver.png usr/share/doc/mysqlmonitor/screenshots
